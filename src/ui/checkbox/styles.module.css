@@ -1,0 +1,30 @@
+.container {
+  .checkbox {
+    height: 22px;
+    appearance: none;
+    aspect-ratio: 1/1;
+    border: 2px solid #d0d0d0;
+    padding: 3px;
+    border-radius: 4px;
+    transition: border-color 200ms;
+
+    &:checked {
+      background: #3c538e;
+    }
+  }
+
+  .label {
+    font-size: 16px;
+    color: #9C9C9C;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  &:hover {
+    cursor: pointer;
+
+    .checkbox:not(:checked) {
+      border-color: #3c538e;
+    }
+  }
+}

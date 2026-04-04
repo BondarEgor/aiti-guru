@@ -1,0 +1,47 @@
+.number {
+  width: 30px;
+  aspect-ratio: 1/1;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b2b3ba;
+  transition:
+    background 100ms,
+    color 100ms;
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  &.active,
+  &:hover {
+    background: #797fea;
+    color: #ffffff;
+  }
+
+  &:not(.active):not(:hover) {
+    border: 1px solid #ececeb;
+  }
+}
+
+.caret {
+  border: 1px solid transparent;
+  color: #b2b3ba;
+  transition:
+    color 100ms,
+    border-color 100ms;
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+
+  &:hover {
+    color: #000000;
+    cursor: pointer;
+    border-color: #ececeb;
+  }
+
+  &.disabled {
+    pointer-events: none;
+  }
+}

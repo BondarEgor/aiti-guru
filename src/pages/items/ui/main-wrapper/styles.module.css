@@ -1,0 +1,72 @@
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.layout {
+  background: #ffffff;
+  padding: 30px 30px 37px;
+
+  .empty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: 40px 2fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 16px;
+    padding: 11.5px 18px;
+    border-left: 3px solid transparent;
+    transition: border-color 200ms;
+
+    .filter {
+      width: max-content;
+
+      .option{
+        font-size: 16px;
+        color: #b2b3ba;
+      }
+
+      &:hover {
+        cursor: pointer;
+        opacity: 0.5;
+      }
+
+      &.active {
+        color: #3c538e;
+      }
+    }
+  }
+  .refreshBtn,
+  .orderBtn {
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #e1e8eb;
+  }
+
+  .refresh {
+    &.loading {
+      animation: spin 0.6s linear infinite;
+    }
+  }
+
+  .sort {
+    transition: rotate 200ms;
+
+    &.rotated {
+      rotate: 180deg;
+    }
+  }
+
+  .add {
+    padding: 10px 20px;
+    color: #000000;
+  }
+}

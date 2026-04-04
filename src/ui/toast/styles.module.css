@@ -1,0 +1,9 @@
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgb(43, 122, 43);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+}

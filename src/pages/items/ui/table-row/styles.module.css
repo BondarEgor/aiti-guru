@@ -1,0 +1,72 @@
+.row {
+  display: grid;
+  grid-template-columns: 40px 2fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 11.5px 18px;
+  border-left: 3px solid transparent;
+  transition: border-color 200ms;
+}
+
+.row:hover {
+  cursor: pointer;
+  border-left-color: #3c538e;
+}
+
+.row.active {
+  border-left-color: #3c538e;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.priceCell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.plus {
+  border-radius: 23px;
+  padding: 1.5px 14px;
+  max-height: 27px;
+  background: #242edb;
+}
+.dots {
+  max-height: 32px;
+  padding: 3px;
+  background: transparent;
+}
+
+.badge {
+  width: 48px;
+  aspect-ratio: 1/1;
+  background: #c4c4c4;
+  border: 1px solid #ececeb;
+  border-radius: 8px;
+}
+
+.title,
+.brand {
+  font-size: 16px;
+  color: #000000;
+  font-weight: 700;
+}
+
+.category {
+  font-size: 14px;
+  color: #b2b3ba;
+}
+
+.sku,.rating {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.rating.low{
+  color: #f11011;
+}
