@@ -27,11 +27,8 @@ export const TableRow = ({
 }) => {
   return (
     <>
-      <div
-        onClick={onSelectProduct}
-        className={cn(s.row, isSelected && s.active)}
-      >
-        <Checkbox checked={isSelected} />
+      <div className={cn(s.row, isSelected && s.active)}>
+        <Checkbox checked={isSelected} onChange={onSelectProduct} />
 
         <div className={s.main}>
           <div className={s.badge} />
@@ -43,7 +40,7 @@ export const TableRow = ({
 
         <Typography className={s.brand} text={brand ?? EMPTY_DASH} />
         <Typography text={sku} className={s.sku} />
-      <div>
+        <div>
           <span>
             <Typography
               text={rating}

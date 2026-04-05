@@ -9,7 +9,6 @@
 }
 
 .row:hover {
-  cursor: pointer;
   border-left-color: #3c538e;
 }
 
@@ -61,12 +60,13 @@
   color: #b2b3ba;
 }
 
-.sku,.rating {
+.sku,
+.rating {
   font-size: 16px;
   font-weight: 500;
   color: #000000;
 }
 
-.rating.low{
+.rating.low {
   color: #f11011;
 }

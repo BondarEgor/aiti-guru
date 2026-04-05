@@ -13,7 +13,8 @@ export const Input = ({
   iconLeft: IconLeft,
   iconRight,
   value,
-  ...rest
+  placeholder,
+  type,
 }: InputProps) => {
   const id = useId();
 
@@ -24,12 +25,13 @@ export const Input = ({
         {IconLeft && <IconLeft />}
 
         <input
-          {...rest}
+          placeholder={placeholder}
+          type={type}
           value={value}
           className={s.input}
           aria-labelledby={id}
           onInput={(e) => onInput((e.target as HTMLInputElement).value)}
-          required
+          required={required}
           aria-required={required}
         />
 

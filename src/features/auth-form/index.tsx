@@ -38,8 +38,6 @@ export const AuthForm = ({ onSuccess }: Props) => {
     onSuccess,
   });
 
-  console.log(loading, " wtf");
-
   const config = [
     {
       field: loginInput,
